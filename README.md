@@ -46,11 +46,16 @@ a local `.env` (see `.env.example`): `KEEPA_API_KEY` (competitor data),
 
 ## Architecture
 
-Every data source sits behind a **provider chosen by an environment variable**,
-so the same app runs on live integrations, on a production warehouse, or fully
-offline on fixtures — without touching feature code. Human decisions are stored
-behind a **single flag** (`USE_DATASTORE`): local JSON files on a laptop, or
-Postgres (with per-user identity and an append-only audit) when hosted.
+The demo in this repo runs entirely on synthetic **Northwind Office** fixtures,
+but it mirrors a real production system. Every data source sits behind a
+**provider chosen by an environment variable**, so the same code runs offline
+on fixtures or against the live stack it was built for: a product catalog /
+PIM (**Merceo**), competitive intelligence (**Keepa** + **SmartScout**), an
+SP-API data warehouse (**Snowflake**), two LLMs (**OpenAI** for image
+generation, **Anthropic Claude** for copy generation and vision checks), and a
+**Postgres** review datastore. Human decisions are stored behind a **single
+flag** (`USE_DATASTORE`): local JSON files on a laptop, or Postgres (per-user
+identity + an append-only audit) when hosted.
 
 ```mermaid
 flowchart TB
@@ -77,13 +82,14 @@ flowchart TB
         DW["warehouse_demo<br/>fixtures + snapshots"]
     end
 
-    subgraph LIVE["Production / live integrations"]
+    subgraph LIVE["Production integrations — the real system"]
         direction LR
-        KE[(Keepa)]
-        OA[(OpenAI)]
-        AN[(Anthropic)]
-        SF[(Snowflake<br/>warehouse)]
-        PH[(ProductHub<br/>PIM)]
+        ME[(Merceo<br/>PIM / catalog)]
+        KE[(Keepa<br/>competitor prices)]
+        SS[(SmartScout<br/>ASINs + search terms)]
+        SF[(Snowflake<br/>SP-API + cost)]
+        OA[(OpenAI<br/>image gen)]
+        AN[(Anthropic Claude<br/>copy + vision)]
     end
 
     subgraph DS["Review datastore — USE_DATASTORE"]
@@ -98,13 +104,19 @@ flowchart TB
     P -->|mock| DP
     I -->|mock| DI
     W -->|DEMO_MODE| DW
-    P -->|northwind_pim| PH
-    W -->|real| SF
+    P -->|live| ME
+    I -->|openai| OA
+    W -->|live| SF
 
-    F1 -.->|copy + scoring| AN
-    F1 -.->|competitors| KE
-    F3 -.->|competitors| KE
-    F2 -.->|image gen| OA
+    F1 -.->|generate + score| AN
+    F1 -.->|product facts| ME
+    F1 -.->|competitor copy| KE
+    F1 -.->|keywords| SS
+    F2 -.->|vision validation| AN
+    F3 -.->|competitor prices| KE
+    F3 -.->|matches| SS
+    F3 -.->|cost to serve| SF
+    F4 -.->|status + fails| SF
 
     DS -->|flag on| PG
     DS -->|flag off| JS
