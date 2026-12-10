@@ -1,0 +1,66 @@
+{
+  "sku": "nw_pen_dozen",
+  "title": "Northwind Retractable Ballpoint Pens, Black, 12 Pack",
+  "hero_path": "product_data/nw_pen_dozen_hero.png",
+  "photo": "product_data/nw_pen_dozen_hero.png",
+  "brand": "Northwind",
+  "category": "pen",
+  "color": "Black",
+  "price": 6.49,
+  "model_number": "NW-PEN_DOZEN",
+  "item_number": "1000009",
+  "asin": "B0DEMO0009",
+  "features": [
+    "12 pens",
+    "Retractable",
+    "Medium point",
+    "Comfort grip"
+  ],
+  "bullets": [
+    "A dozen retractable ballpoint pens with smooth black ink",
+    "Cushioned grip stays comfortable through long notes",
+    "Medium 1.0 mm point for clean, consistent lines",
+    "Click mechanism rated for thousands of cycles"
+  ],
+  "description": "A dozen retractable ballpoint pens with smooth black ink. Cushioned grip stays comfortable through long notes Medium 1.0 mm point for clean, consistent lines Click mechanism rated for thousands of cycles.",
+  "dimensions": {
+    "length": "6.0 in",
+    "width": "4.0 in",
+    "height": "1.0 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "pen",
+    "color": "Black",
+    "item_number": "1000009",
+    "model_number": "NW-PEN_DOZEN",
+    "asin": "B0DEMO0009",
+    "upc": "800000000009",
+    "price": 6.49,
+    "dimensions": {
+      "length": "6.0 in",
+      "width": "4.0 in",
+      "height": "1.0 in"
+    },
+    "features": [
+      "12 pens",
+      "Retractable",
+      "Medium point",
+      "Comfort grip"
+    ],
+    "bullets": [
+      "A dozen retractable ballpoint pens with smooth black ink",
+      "Cushioned grip stays comfortable through long notes",
+      "Medium 1.0 mm point for clean, consistent lines",
+      "Click mechanism rated for thousands of cycles"
+    ],
+    "description": "A dozen retractable ballpoint pens with smooth black ink. Cushioned grip stays comfortable through long notes Medium 1.0 mm point for clean, consistent lines Click mechanism rated for thousands of cycles.",
+    "live_bullets": [
+      "A dozen retractable ballpoint pens with smooth black ink",
+      "Cushioned grip stays comfortable through long notes",
+      "Medium 1.0 mm point for clean, consistent lines",
+      "Click mechanism rated for thousands of cycles"
+    ],
+    "live_item_highlights": "12 pens; Retractable; Medium point; Comfort grip"
+  }
+}

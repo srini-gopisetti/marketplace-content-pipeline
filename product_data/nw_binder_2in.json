@@ -1,0 +1,66 @@
+{
+  "sku": "nw_binder_2in",
+  "title": "Northwind Heavy-Duty View Binder, 2 Inch, Blue",
+  "hero_path": "product_data/nw_binder_2in_hero.png",
+  "photo": "product_data/nw_binder_2in_hero.png",
+  "brand": "Northwind",
+  "category": "binder",
+  "color": "Blue",
+  "price": 8.49,
+  "model_number": "NW-BINDER_2IN",
+  "item_number": "1000003",
+  "asin": "B0DEMO0003",
+  "features": [
+    "2 inch rings",
+    "View cover",
+    "Holds 375 sheets",
+    "Locking D-rings"
+  ],
+  "bullets": [
+    "Heavy-duty 2-inch view binder holds up to 375 sheets",
+    "Clear overlay on the cover and spine for custom inserts",
+    "Locking D-rings keep pages aligned and turn smoothly",
+    "Built for daily use at the office or school"
+  ],
+  "description": "Heavy-duty 2-inch view binder holds up to 375 sheets. Clear overlay on the cover and spine for custom inserts Locking D-rings keep pages aligned and turn smoothly Built for daily use at the office or school.",
+  "dimensions": {
+    "length": "11.5 in",
+    "width": "2.5 in",
+    "height": "11.0 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "binder",
+    "color": "Blue",
+    "item_number": "1000003",
+    "model_number": "NW-BINDER_2IN",
+    "asin": "B0DEMO0003",
+    "upc": "800000000003",
+    "price": 8.49,
+    "dimensions": {
+      "length": "11.5 in",
+      "width": "2.5 in",
+      "height": "11.0 in"
+    },
+    "features": [
+      "2 inch rings",
+      "View cover",
+      "Holds 375 sheets",
+      "Locking D-rings"
+    ],
+    "bullets": [
+      "Heavy-duty 2-inch view binder holds up to 375 sheets",
+      "Clear overlay on the cover and spine for custom inserts",
+      "Locking D-rings keep pages aligned and turn smoothly",
+      "Built for daily use at the office or school"
+    ],
+    "description": "Heavy-duty 2-inch view binder holds up to 375 sheets. Clear overlay on the cover and spine for custom inserts Locking D-rings keep pages aligned and turn smoothly Built for daily use at the office or school.",
+    "live_bullets": [
+      "Heavy-duty 2-inch view binder holds up to 375 sheets",
+      "Clear overlay on the cover and spine for custom inserts",
+      "Locking D-rings keep pages aligned and turn smoothly",
+      "Built for daily use at the office or school"
+    ],
+    "live_item_highlights": "2 inch rings; View cover; Holds 375 sheets; Locking D-rings"
+  }
+}

@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: pipeline
+          POSTGRES_PASSWORD: pipeline
+          POSTGRES_DB: pipeline
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U pipeline"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 20
+
+    env:
+      # Datastore tests run against the Postgres service; without this they
+      # skip. The suite's conftest defaults DEMO_MODE + mock backends on.
+      DATABASE_URL: postgresql+psycopg://pipeline:pipeline@localhost:5432/pipeline
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt -r requirements-dev.txt
+          pip install -e .   # install the `pipeline` package (PEP 660 editable)
+
+      - name: Lint (ruff)
+        run: python -m ruff check .
+
+      - name: Tests (pytest, incl. datastore against Postgres)
+        run: python -m pytest tests/ -q

@@ -1,0 +1,66 @@
+{
+  "sku": "nw_folder_100",
+  "title": "Northwind Manila File Folders, Letter Size, 100 Pack",
+  "hero_path": "product_data/nw_folder_100_hero.png",
+  "photo": "product_data/nw_folder_100_hero.png",
+  "brand": "Northwind",
+  "category": "file folder",
+  "color": "Manila",
+  "price": 14.99,
+  "model_number": "NW-FOLDER_100",
+  "item_number": "1000008",
+  "asin": "B0DEMO0008",
+  "features": [
+    "100 folders",
+    "1/3-cut tabs",
+    "Letter size",
+    "Reinforced"
+  ],
+  "bullets": [
+    "One hundred letter-size manila folders for everyday filing",
+    "Assorted 1/3-cut tabs make labeling easy",
+    "Reinforced tabs stand up to repeated handling",
+    "11-point stock holds its shape in the drawer"
+  ],
+  "description": "One hundred letter-size manila folders for everyday filing. Assorted 1/3-cut tabs make labeling easy Reinforced tabs stand up to repeated handling 11-point stock holds its shape in the drawer.",
+  "dimensions": {
+    "length": "11.75 in",
+    "width": "9.5 in",
+    "height": "2.0 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "file folder",
+    "color": "Manila",
+    "item_number": "1000008",
+    "model_number": "NW-FOLDER_100",
+    "asin": "B0DEMO0008",
+    "upc": "800000000008",
+    "price": 14.99,
+    "dimensions": {
+      "length": "11.75 in",
+      "width": "9.5 in",
+      "height": "2.0 in"
+    },
+    "features": [
+      "100 folders",
+      "1/3-cut tabs",
+      "Letter size",
+      "Reinforced"
+    ],
+    "bullets": [
+      "One hundred letter-size manila folders for everyday filing",
+      "Assorted 1/3-cut tabs make labeling easy",
+      "Reinforced tabs stand up to repeated handling",
+      "11-point stock holds its shape in the drawer"
+    ],
+    "description": "One hundred letter-size manila folders for everyday filing. Assorted 1/3-cut tabs make labeling easy Reinforced tabs stand up to repeated handling 11-point stock holds its shape in the drawer.",
+    "live_bullets": [
+      "One hundred letter-size manila folders for everyday filing",
+      "Assorted 1/3-cut tabs make labeling easy",
+      "Reinforced tabs stand up to repeated handling",
+      "11-point stock holds its shape in the drawer"
+    ],
+    "live_item_highlights": "100 folders; 1/3-cut tabs; Letter size; Reinforced"
+  }
+}

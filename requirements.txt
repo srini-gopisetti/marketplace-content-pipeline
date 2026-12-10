@@ -1,0 +1,48 @@
+# Pinned to the versions this project actually runs on.
+#
+# This list is deliberately NOT a `pip freeze`. The frozen one carried
+# torch, diffusers, transformers, accelerate and onnxruntime -- roughly
+# 2 GB of machine-learning stack left over from a local image-generation
+# backend that was removed long ago and is imported by nothing. Every
+# package below was confirmed to be imported by code that still exists.
+
+# --- app and images -------------------------------------------------
+streamlit==1.50.0
+pillow==11.3.0
+numpy==2.0.2
+scipy==1.13.1
+scikit-image==0.24.0
+
+# --- product data and spreadsheets ----------------------------------
+pandas==2.3.3
+openpyxl==3.1.5        # .xlsx
+xlrd==2.0.2            # .xls (the older binary format)
+odfpy==1.4.1           # .ods
+requests==2.32.5
+charset-normalizer==3.5.1
+
+# --- APIs -----------------------------------------------------------
+anthropic==0.125.0     # image checking, title/bullet generation
+openai==2.48.0         # image generation
+boto3==1.42.97         # only for the (stubbed) Bedrock backend
+
+# --- reporting ------------------------------------------------------
+reportlab==4.2.5       # the PDF title-review report
+
+# --- Multipack sticker placement (large: ~300 MB, plus a ~900 MB model
+# downloaded on first use to ~/.u2net) -----------------------------------
+# REQUIRED since 2026-10-23. The pack sticker is fitted to the product's
+# real outline using BiRefNet (mask.generate_product_mask_ai). Without
+# these, placement silently falls back to the classical mask, which reads
+# white packaging as background -- stickers then land off the product.
+rembg==2.0.61
+onnxruntime==1.19.2
+
+# Search Query Performance direct from Snowflake (sqp_snowflake.py).
+# secure-local-storage pulls in keyring so the Azure AD token caches
+# and you are not prompted on every query.
+snowflake-connector-python[secure-local-storage]
+
+# Datastore (review decisions + audit). Postgres in prod; see DATABASE_URL.
+SQLAlchemy==2.0.58
+psycopg[binary]==3.2.13

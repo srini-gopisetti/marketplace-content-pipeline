@@ -1,0 +1,66 @@
+{
+  "sku": "nw_tape_6pk",
+  "title": "Northwind Invisible Tape, 3/4 Inch, 6 Rolls",
+  "hero_path": "product_data/nw_tape_6pk_hero.png",
+  "photo": "product_data/nw_tape_6pk_hero.png",
+  "brand": "Northwind",
+  "category": "tape",
+  "color": "Clear",
+  "price": 7.99,
+  "model_number": "NW-TAPE_6PK",
+  "item_number": "1000007",
+  "asin": "B0DEMO0007",
+  "features": [
+    "6 rolls",
+    "Invisible finish",
+    "Writable",
+    "3/4 inch wide"
+  ],
+  "bullets": [
+    "Six rolls of invisible tape that disappears on paper",
+    "Write on it with pen, pencil or marker",
+    "Photo-safe and no yellowing over time",
+    "3/4-inch width for everyday mending and sealing"
+  ],
+  "description": "Six rolls of invisible tape that disappears on paper. Write on it with pen, pencil or marker Photo-safe and no yellowing over time 3/4-inch width for everyday mending and sealing.",
+  "dimensions": {
+    "length": "5.0 in",
+    "width": "5.0 in",
+    "height": "1.5 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "tape",
+    "color": "Clear",
+    "item_number": "1000007",
+    "model_number": "NW-TAPE_6PK",
+    "asin": "B0DEMO0007",
+    "upc": "800000000007",
+    "price": 7.99,
+    "dimensions": {
+      "length": "5.0 in",
+      "width": "5.0 in",
+      "height": "1.5 in"
+    },
+    "features": [
+      "6 rolls",
+      "Invisible finish",
+      "Writable",
+      "3/4 inch wide"
+    ],
+    "bullets": [
+      "Six rolls of invisible tape that disappears on paper",
+      "Write on it with pen, pencil or marker",
+      "Photo-safe and no yellowing over time",
+      "3/4-inch width for everyday mending and sealing"
+    ],
+    "description": "Six rolls of invisible tape that disappears on paper. Write on it with pen, pencil or marker Photo-safe and no yellowing over time 3/4-inch width for everyday mending and sealing.",
+    "live_bullets": [
+      "Six rolls of invisible tape that disappears on paper",
+      "Write on it with pen, pencil or marker",
+      "Photo-safe and no yellowing over time",
+      "3/4-inch width for everyday mending and sealing"
+    ],
+    "live_item_highlights": "6 rolls; Invisible finish; Writable; 3/4 inch wide"
+  }
+}

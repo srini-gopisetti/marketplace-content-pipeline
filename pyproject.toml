@@ -1,0 +1,67 @@
+# Tooling + packaging config for the content pipeline.
+#
+# The code lives in the `pipeline` package (feature-first sub-packages:
+# images / copy / keywords / pricing / alerts / review, plus providers /
+# data / shared / cli). It is installed editable (`pip install -e .`) so
+# `import pipeline...`, `streamlit run pipeline/app.py`, `python -m
+# pipeline.<pkg>.<module>` and pytest all resolve from any working dir.
+# Runtime dependencies stay in requirements.txt (the single source).
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "northwind-content-pipeline"
+version = "0.1.0"
+description = "Marketplace listing content pipeline (images, copy, pricing, review)."
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+include = ["pipeline*"]
+
+[tool.ruff]
+# Lint for 3.9: the hosted image is python:3.11, but the code still runs on
+# 3.9 on the dev machine during the move, so modernizations must stay valid
+# on BOTH (e.g. not rewrite datetime.timezone.utc to the 3.11-only
+# datetime.UTC). Bump to py311 once 3.9 is retired.
+target-version = "py39"
+line-length = 110
+extend-exclude = [".venv", "venv", "env", "output", "output_archive",
+                  "review_data", "reports", "curated_listings"]
+
+[tool.ruff.lint]
+# A focused set: real correctness problems first, not a style crusade on a
+# large existing codebase. F = pyflakes (undefined names, unused imports,
+# f-string and format bugs), E9 = syntax/runtime errors, B = likely bugs
+# (bugbear), UP = safe modernizations, I = import order.
+select = ["F", "E9", "B", "UP", "I"]
+# Correctness rules (F*, E9, B033 duplicate items, UP modernizations) are
+# enforced. These are deferred -- advisory or verified false-positive on
+# this codebase, and not worth churning 70 existing files for now:
+ignore = [
+    "B008",   # function call in argument default -- Streamlit/Click patterns use it
+    "B905",   # zip() without strict= -- fine on 3.11, noisy to retrofit
+    "UP015",  # redundant open() mode -- cosmetic
+    "UP031",  # %-format -> .format() -- %-format is valid; the rewrite is an unsafe fix
+    "B007",   # unused loop variable -- cosmetic (would just rename to _)
+    "B023",   # loop var in a closure -- every hit here is a lambda invoked in the
+              #   same iteration (verified), so late-binding never applies
+    "B904",   # raise ... from -- exception chaining, nice-to-have, 1 site
+    "F841",   # unused local -- the existing hits are intentional partial tuple unpacking
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests lean on fixtures and star-style imports; keep them loose.
+"tests/*" = ["F401", "F811"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+# Put the repo root on sys.path so `import pipeline...` resolves without an
+# editable install (older setuptools can't do PEP 660). CI/Docker still
+# `pip install -e .`, but this keeps the suite runnable from a bare checkout.
+pythonpath = ["."]
+# Only the free, offline suite. test_validation_model.py is a paid model
+# eval (it calls the vision API) -- run it by hand, not in the gate:
+#   python test_validation_model.py
+testpaths = ["tests"]

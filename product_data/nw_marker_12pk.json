@@ -1,0 +1,66 @@
+{
+  "sku": "nw_marker_12pk",
+  "title": "Northwind Dry-Erase Markers, Chisel Tip, 12 Pack",
+  "hero_path": "product_data/nw_marker_12pk_hero.png",
+  "photo": "product_data/nw_marker_12pk_hero.png",
+  "brand": "Northwind",
+  "category": "dry erase marker",
+  "color": "Assorted",
+  "price": 12.99,
+  "model_number": "NW-MARKER_12PK",
+  "item_number": "1000004",
+  "asin": "B0DEMO0004",
+  "features": [
+    "12 markers",
+    "Chisel tip",
+    "Low odor",
+    "Assorted colors"
+  ],
+  "bullets": [
+    "Pack of 12 low-odor dry-erase markers in assorted colors",
+    "Chisel tip draws both broad and fine lines",
+    "Erases cleanly from whiteboards and glass",
+    "Vivid, consistent ink from first use to last"
+  ],
+  "description": "Pack of 12 low-odor dry-erase markers in assorted colors. Chisel tip draws both broad and fine lines Erases cleanly from whiteboards and glass Vivid, consistent ink from first use to last.",
+  "dimensions": {
+    "length": "6.0 in",
+    "width": "4.0 in",
+    "height": "1.0 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "dry erase marker",
+    "color": "Assorted",
+    "item_number": "1000004",
+    "model_number": "NW-MARKER_12PK",
+    "asin": "B0DEMO0004",
+    "upc": "800000000004",
+    "price": 12.99,
+    "dimensions": {
+      "length": "6.0 in",
+      "width": "4.0 in",
+      "height": "1.0 in"
+    },
+    "features": [
+      "12 markers",
+      "Chisel tip",
+      "Low odor",
+      "Assorted colors"
+    ],
+    "bullets": [
+      "Pack of 12 low-odor dry-erase markers in assorted colors",
+      "Chisel tip draws both broad and fine lines",
+      "Erases cleanly from whiteboards and glass",
+      "Vivid, consistent ink from first use to last"
+    ],
+    "description": "Pack of 12 low-odor dry-erase markers in assorted colors. Chisel tip draws both broad and fine lines Erases cleanly from whiteboards and glass Vivid, consistent ink from first use to last.",
+    "live_bullets": [
+      "Pack of 12 low-odor dry-erase markers in assorted colors",
+      "Chisel tip draws both broad and fine lines",
+      "Erases cleanly from whiteboards and glass",
+      "Vivid, consistent ink from first use to last"
+    ],
+    "live_item_highlights": "12 markers; Chisel tip; Low odor; Assorted colors"
+  }
+}

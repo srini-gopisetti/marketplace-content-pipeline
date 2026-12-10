@@ -1,0 +1,29 @@
+# Keep the image small and secret-free. Data belongs on a mounted volume,
+# not in the image.
+.git
+.venv
+venv
+env
+__pycache__
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Data and build outputs (mounted at runtime, see Dockerfile)
+output/
+output_archive/
+review_data/
+review_data_backups/
+reports/
+curated_listings/
+competitor_data/
+sqp_data/
+live_listings/
+*.log
+
+# Local tooling
+.DS_Store
+.idea
+.vscode
+.pytest_cache

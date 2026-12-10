@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.northwind.contentpipeline.daily</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/open</string>
+    <string>-g</string>
+    <string>-W</string>
+    <string>/Users/gopsr001/Applications/Content Pipeline Daily.app</string>
+  </array>
+    <!-- The app (ops/install_daily.sh builds it) runs daily_report.py: macOS lets it read
+       Documents once you allow it; a background python can't. Every day at 9:00; if the Mac is asleep then, it runs when it wakes -->
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+  <key>StandardOutPath</key><string>/tmp/contentpipeline.daily.out</string>
+  <key>StandardErrorPath</key><string>/tmp/contentpipeline.daily.err</string>
+</dict>
+</plist>

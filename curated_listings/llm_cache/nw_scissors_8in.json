@@ -1,0 +1,102 @@
+{
+  "candidates": [
+    {
+      "title": "Northwind Stainless Steel Scissors, 8 Inch",
+      "item_highlights": "8 inch; Stainless blades; Comfort handle",
+      "retained_terms": [
+        "scissors"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Scissors, Black",
+      "item_highlights": "Stainless blades; Comfort handle; All-purpose",
+      "retained_terms": [
+        "scissors"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "long_candidates": [
+    {
+      "title": "Northwind Stainless Steel Scissors, 8 Inch - 8 inch, Stainless blades",
+      "item_highlights": "8 inch; Stainless blades; Comfort handle",
+      "retained_terms": [
+        "all-purpose",
+        "blades",
+        "comfort",
+        "handle",
+        "inch",
+        "scissors"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Scissors | 8 inch, Stainless blades, Comfort handle | Black",
+      "item_highlights": "8 inch; Stainless blades; Comfort handle; All-purpose",
+      "retained_terms": [
+        "all-purpose",
+        "blades",
+        "comfort",
+        "handle"
+      ],
+      "dropped_terms": [
+        "inch",
+        "scissors"
+      ],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "bullets": [
+    "All-purpose 8-inch scissors with stainless-steel blades",
+    "Soft-grip handles reduce hand fatigue",
+    "Precision-ground edge cuts paper, card and fabric",
+    "Balanced design for clean, controlled cuts"
+  ],
+  "description": "All-purpose 8-inch scissors with stainless-steel blades. Soft-grip handles reduce hand fatigue Precision-ground edge cuts paper, card and fabric Balanced design for clean, controlled cuts.",
+  "search_terms": "all-purpose blades comfort handle inch scissors stainless",
+  "keyword_source": "Search Query Performance (demo)",
+  "unsupported": [],
+  "warnings": [],
+  "cached": true,
+  "audit": {
+    "generated_at": "2026-12-08T21:13:08",
+    "keyword_source": "SQP (demo)",
+    "num_candidates": 2,
+    "priority_keywords": [
+      "all-purpose",
+      "blades",
+      "comfort",
+      "handle",
+      "inch",
+      "scissors"
+    ]
+  }
+}

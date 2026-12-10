@@ -1,0 +1,13 @@
+# Do NOT auto-rerun on file save.
+#
+# This was on, and it silently broke live use: every time a source file
+# was saved while someone had the app open, their session re-ran, which
+# closes an open dialog and abandons whatever was in flight. Clicking
+# "Redo it" and then having the file change mid-generation looks exactly
+# like the button doing nothing. A restart after a change is one
+# disruption at a known moment instead of one per save.
+[server]
+runOnSave = false
+
+[browser]
+gatherUsageStats = false

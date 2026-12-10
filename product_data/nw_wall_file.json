@@ -1,0 +1,66 @@
+{
+  "sku": "nw_wall_file",
+  "title": "Northwind Wall File Organizer, 5-Pocket",
+  "hero_path": "product_data/nw_wall_file_hero.png",
+  "photo": "product_data/nw_wall_file_hero.png",
+  "brand": "Northwind",
+  "category": "wall file",
+  "color": "Black",
+  "price": 29.99,
+  "model_number": "NW-WALL_FILE",
+  "item_number": "1000002",
+  "asin": "B0DEMO0002",
+  "features": [
+    "5 pockets",
+    "Wall-mountable",
+    "Hardware included",
+    "Letter-size"
+  ],
+  "bullets": [
+    "Five-pocket wall file gets paper off the desk and onto the wall",
+    "Mounts in minutes with the included hardware",
+    "Each pocket holds letter-size files and folders",
+    "Sturdy molded construction for daily use"
+  ],
+  "description": "Five-pocket wall file gets paper off the desk and onto the wall. Mounts in minutes with the included hardware Each pocket holds letter-size files and folders Sturdy molded construction for daily use.",
+  "dimensions": {
+    "length": "13.0 in",
+    "width": "4.0 in",
+    "height": "24.0 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "wall file",
+    "color": "Black",
+    "item_number": "1000002",
+    "model_number": "NW-WALL_FILE",
+    "asin": "B0DEMO0002",
+    "upc": "800000000002",
+    "price": 29.99,
+    "dimensions": {
+      "length": "13.0 in",
+      "width": "4.0 in",
+      "height": "24.0 in"
+    },
+    "features": [
+      "5 pockets",
+      "Wall-mountable",
+      "Hardware included",
+      "Letter-size"
+    ],
+    "bullets": [
+      "Five-pocket wall file gets paper off the desk and onto the wall",
+      "Mounts in minutes with the included hardware",
+      "Each pocket holds letter-size files and folders",
+      "Sturdy molded construction for daily use"
+    ],
+    "description": "Five-pocket wall file gets paper off the desk and onto the wall. Mounts in minutes with the included hardware Each pocket holds letter-size files and folders Sturdy molded construction for daily use.",
+    "live_bullets": [
+      "Five-pocket wall file gets paper off the desk and onto the wall",
+      "Mounts in minutes with the included hardware",
+      "Each pocket holds letter-size files and folders",
+      "Sturdy molded construction for daily use"
+    ],
+    "live_item_highlights": "5 pockets; Wall-mountable; Hardware included; Letter-size"
+  }
+}

@@ -1,0 +1,63 @@
+# ---- secrets: never commit ----
+.env
+*.pem
+*.key
+
+# ---- environment ----
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/secrets.toml
+
+# ---- generated images (3.3 GB; mostly discarded candidates) ----
+# Finished images are shared via the SharePoint push and snapshotted
+# into output_archive/, so Git is the wrong place for them -- it stores
+# every version of every binary forever.
+output/
+output_archive/
+
+# ---- run artefacts ----
+batch_runs/
+
+# ---- review state ----
+# Appended to by every generation and already shared a different way
+# (REVIEW_DATA_DIR pointed at a synced folder), so tracking it here
+# would mean constant conflicts between people for no gain.
+review_data/
+review_data_backups/
+
+# ---- superseded by git itself ----
+# Hand-made copies of product_data/ that existed because there was no
+# version control. Kept on disk, not tracked.
+product_data_backups/
+
+# Derived cache: the parsed product spreadsheet (rebuilt from the xlsx).
+product_data_cache.pkl
+
+# Offline review packages (build output -- images, can be hundreds of MB)
+review_packages/
+
+# Built reviewer packages: code plus hundreds of MB of images, and
+# regenerable from build_reviewer_app.py at any time.
+reviewer_app_*/
+
+# Derived: hardlinks + generated index.html for the in-app review board.
+.review_component/
+
+# unstamped frames kept beside candidates so the stamp can be redrawn
+# for free -- regenerable, and large
+output/*/candidates/*__prestamp.png
+
+# Generated staging sheet for Walmart/Target upload (rebuilt by
+# syndication.staging_sheet from pim_snapshot.json).
+syndication_data/*.xlsx
+review_zips/
+marketplace_data/
+reports/
+
+# per-run copy outputs
+curated_listings/copy_runs/
+curated_listings/enriched/
+curated_listings/sheet_products/
+curated_listings/sheet_rows/

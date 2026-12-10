@@ -1,0 +1,102 @@
+{
+  "candidates": [
+    {
+      "title": "Northwind Spiral Notebook, College Ruled, 3 Pack",
+      "item_highlights": "3 notebooks; College ruled; 70 sheets each",
+      "retained_terms": [
+        "notebook"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Notebook, Assorted",
+      "item_highlights": "College ruled; 70 sheets each; Perforated",
+      "retained_terms": [
+        "notebook"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "long_candidates": [
+    {
+      "title": "Northwind Spiral Notebook, College Ruled, 3 Pack - 3 notebooks, College ruled",
+      "item_highlights": "3 notebooks; College ruled; 70 sheets each",
+      "retained_terms": [
+        "college",
+        "each",
+        "notebook",
+        "notebooks",
+        "perforated",
+        "ruled"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Notebook | 3 notebooks, College ruled, 70 sheets each | Assorted",
+      "item_highlights": "3 notebooks; College ruled; 70 sheets each; Perforated",
+      "retained_terms": [
+        "college",
+        "each",
+        "notebook",
+        "notebooks"
+      ],
+      "dropped_terms": [
+        "perforated",
+        "ruled"
+      ],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "bullets": [
+    "Three college-ruled spiral notebooks, 70 sheets each",
+    "Perforated pages tear out cleanly",
+    "Durable covers in assorted colors",
+    "Spiral binding lays flat for easy writing"
+  ],
+  "description": "Three college-ruled spiral notebooks, 70 sheets each. Perforated pages tear out cleanly Durable covers in assorted colors Spiral binding lays flat for easy writing.",
+  "search_terms": "college each notebook notebooks perforated ruled sheets",
+  "keyword_source": "Search Query Performance (demo)",
+  "unsupported": [],
+  "warnings": [],
+  "cached": true,
+  "audit": {
+    "generated_at": "2026-12-08T21:13:08",
+    "keyword_source": "SQP (demo)",
+    "num_candidates": 2,
+    "priority_keywords": [
+      "college",
+      "each",
+      "notebook",
+      "notebooks",
+      "perforated",
+      "ruled"
+    ]
+  }
+}

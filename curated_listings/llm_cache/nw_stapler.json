@@ -1,0 +1,102 @@
+{
+  "candidates": [
+    {
+      "title": "Northwind Full-Strip Desk Stapler, Black",
+      "item_highlights": "Full strip; 20-sheet capacity; Metal base",
+      "retained_terms": [
+        "stapler"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Stapler, Black",
+      "item_highlights": "20-sheet capacity; Metal base; Jam resistant",
+      "retained_terms": [
+        "stapler"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "long_candidates": [
+    {
+      "title": "Northwind Full-Strip Desk Stapler, Black - Full strip, 20-sheet capacity",
+      "item_highlights": "Full strip; 20-sheet capacity; Metal base",
+      "retained_terms": [
+        "20-sheet",
+        "base",
+        "capacity",
+        "full",
+        "jam",
+        "metal"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Stapler | Full strip, 20-sheet capacity, Metal base | Black",
+      "item_highlights": "Full strip; 20-sheet capacity; Metal base; Jam resistant",
+      "retained_terms": [
+        "20-sheet",
+        "base",
+        "capacity",
+        "full"
+      ],
+      "dropped_terms": [
+        "jam",
+        "metal"
+      ],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "bullets": [
+    "Full-strip desk stapler fastens up to 20 sheets at once",
+    "Weighted metal base stays put while you work",
+    "Jam-resistant mechanism for smooth, reliable binding",
+    "Loads a full strip of standard fasteners"
+  ],
+  "description": "Full-strip desk stapler fastens up to 20 sheets at once. Weighted metal base stays put while you work Jam-resistant mechanism for smooth, reliable binding Loads a full strip of standard fasteners.",
+  "search_terms": "20-sheet base capacity full jam metal resistant stapler strip",
+  "keyword_source": "Search Query Performance (demo)",
+  "unsupported": [],
+  "warnings": [],
+  "cached": true,
+  "audit": {
+    "generated_at": "2026-12-08T21:13:08",
+    "keyword_source": "SQP (demo)",
+    "num_candidates": 2,
+    "priority_keywords": [
+      "20-sheet",
+      "base",
+      "capacity",
+      "full",
+      "jam",
+      "metal"
+    ]
+  }
+}

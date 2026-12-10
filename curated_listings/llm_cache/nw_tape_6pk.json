@@ -1,0 +1,102 @@
+{
+  "candidates": [
+    {
+      "title": "Northwind Invisible Tape, 3/4 Inch, 6 Rolls",
+      "item_highlights": "6 rolls; Invisible finish; Writable",
+      "retained_terms": [
+        "tape"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Tape, Clear",
+      "item_highlights": "Invisible finish; Writable; 3/4 inch wide",
+      "retained_terms": [
+        "tape"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "long_candidates": [
+    {
+      "title": "Northwind Invisible Tape, 3/4 Inch, 6 Rolls - 6 rolls, Invisible finish",
+      "item_highlights": "6 rolls; Invisible finish; Writable",
+      "retained_terms": [
+        "3/4",
+        "finish",
+        "inch",
+        "invisible",
+        "rolls",
+        "tape"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Tape | 6 rolls, Invisible finish, Writable | Clear",
+      "item_highlights": "6 rolls; Invisible finish; Writable; 3/4 inch wide",
+      "retained_terms": [
+        "3/4",
+        "finish",
+        "inch",
+        "invisible"
+      ],
+      "dropped_terms": [
+        "rolls",
+        "tape"
+      ],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "bullets": [
+    "Six rolls of invisible tape that disappears on paper",
+    "Write on it with pen, pencil or marker",
+    "Photo-safe and no yellowing over time",
+    "3/4-inch width for everyday mending and sealing"
+  ],
+  "description": "Six rolls of invisible tape that disappears on paper. Write on it with pen, pencil or marker Photo-safe and no yellowing over time 3/4-inch width for everyday mending and sealing.",
+  "search_terms": "3/4 finish inch invisible rolls tape wide writable",
+  "keyword_source": "Search Query Performance (demo)",
+  "unsupported": [],
+  "warnings": [],
+  "cached": true,
+  "audit": {
+    "generated_at": "2026-12-08T21:13:08",
+    "keyword_source": "SQP (demo)",
+    "num_candidates": 2,
+    "priority_keywords": [
+      "3/4",
+      "finish",
+      "inch",
+      "invisible",
+      "rolls",
+      "tape"
+    ]
+  }
+}

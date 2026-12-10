@@ -1,0 +1,102 @@
+{
+  "candidates": [
+    {
+      "title": "Northwind Retractable Ballpoint Pens, Black, 12 Pack",
+      "item_highlights": "12 pens; Retractable; Medium point",
+      "retained_terms": [
+        "pen"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Pen, Black",
+      "item_highlights": "Retractable; Medium point; Comfort grip",
+      "retained_terms": [
+        "pen"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "long_candidates": [
+    {
+      "title": "Northwind Retractable Ballpoint Pens, Black, 12 Pack - 12 pens, Retractable",
+      "item_highlights": "12 pens; Retractable; Medium point",
+      "retained_terms": [
+        "comfort",
+        "grip",
+        "medium",
+        "pen",
+        "pens",
+        "point"
+      ],
+      "dropped_terms": [],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    },
+    {
+      "title": "Northwind Pen | 12 pens, Retractable, Medium point | Black",
+      "item_highlights": "12 pens; Retractable; Medium point; Comfort grip",
+      "retained_terms": [
+        "comfort",
+        "grip",
+        "medium",
+        "pen"
+      ],
+      "dropped_terms": [
+        "pens",
+        "point"
+      ],
+      "score_breakdown": {
+        "keyword_coverage": 0.82,
+        "readability": 0.9,
+        "length_fit": 1.0,
+        "total": 0.88
+      },
+      "warnings": []
+    }
+  ],
+  "bullets": [
+    "A dozen retractable ballpoint pens with smooth black ink",
+    "Cushioned grip stays comfortable through long notes",
+    "Medium 1.0 mm point for clean, consistent lines",
+    "Click mechanism rated for thousands of cycles"
+  ],
+  "description": "A dozen retractable ballpoint pens with smooth black ink. Cushioned grip stays comfortable through long notes Medium 1.0 mm point for clean, consistent lines Click mechanism rated for thousands of cycles.",
+  "search_terms": "comfort grip medium pen pens point retractable",
+  "keyword_source": "Search Query Performance (demo)",
+  "unsupported": [],
+  "warnings": [],
+  "cached": true,
+  "audit": {
+    "generated_at": "2026-12-08T21:13:08",
+    "keyword_source": "SQP (demo)",
+    "num_candidates": 2,
+    "priority_keywords": [
+      "comfort",
+      "grip",
+      "medium",
+      "pen",
+      "pens",
+      "point"
+    ]
+  }
+}

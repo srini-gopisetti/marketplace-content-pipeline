@@ -1,0 +1,66 @@
+{
+  "sku": "nw_letter_tray",
+  "title": "Northwind Stackable Letter Tray, Black",
+  "hero_path": "product_data/nw_letter_tray_hero.png",
+  "photo": "product_data/nw_letter_tray_hero.png",
+  "brand": "Northwind",
+  "category": "letter tray",
+  "color": "Black",
+  "price": 11.99,
+  "model_number": "NW-LETTER_TRAY",
+  "item_number": "1000001",
+  "asin": "B0DEMO0001",
+  "features": [
+    "Stackable design",
+    "Holds letter-size paper",
+    "Non-skid feet",
+    "Steel mesh"
+  ],
+  "bullets": [
+    "Stackable steel-mesh letter tray keeps the desk clear",
+    "Holds letter-size documents, folders and mail",
+    "Non-skid feet keep the tray in place",
+    "Durable powder-coated steel construction"
+  ],
+  "description": "Stackable steel-mesh letter tray keeps the desk clear. Holds letter-size documents, folders and mail Non-skid feet keep the tray in place Durable powder-coated steel construction.",
+  "dimensions": {
+    "length": "13.5 in",
+    "width": "10.0 in",
+    "height": "2.75 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "letter tray",
+    "color": "Black",
+    "item_number": "1000001",
+    "model_number": "NW-LETTER_TRAY",
+    "asin": "B0DEMO0001",
+    "upc": "800000000001",
+    "price": 11.99,
+    "dimensions": {
+      "length": "13.5 in",
+      "width": "10.0 in",
+      "height": "2.75 in"
+    },
+    "features": [
+      "Stackable design",
+      "Holds letter-size paper",
+      "Non-skid feet",
+      "Steel mesh"
+    ],
+    "bullets": [
+      "Stackable steel-mesh letter tray keeps the desk clear",
+      "Holds letter-size documents, folders and mail",
+      "Non-skid feet keep the tray in place",
+      "Durable powder-coated steel construction"
+    ],
+    "description": "Stackable steel-mesh letter tray keeps the desk clear. Holds letter-size documents, folders and mail Non-skid feet keep the tray in place Durable powder-coated steel construction.",
+    "live_bullets": [
+      "Stackable steel-mesh letter tray keeps the desk clear",
+      "Holds letter-size documents, folders and mail",
+      "Non-skid feet keep the tray in place",
+      "Durable powder-coated steel construction"
+    ],
+    "live_item_highlights": "Stackable design; Holds letter-size paper; Non-skid feet; Steel mesh"
+  }
+}

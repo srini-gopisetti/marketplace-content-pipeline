@@ -1,0 +1,66 @@
+{
+  "sku": "nw_scissors_8in",
+  "title": "Northwind Stainless Steel Scissors, 8 Inch",
+  "hero_path": "product_data/nw_scissors_8in_hero.png",
+  "photo": "product_data/nw_scissors_8in_hero.png",
+  "brand": "Northwind",
+  "category": "scissors",
+  "color": "Black",
+  "price": 5.99,
+  "model_number": "NW-SCISSORS_8IN",
+  "item_number": "1000010",
+  "asin": "B0DEMO0010",
+  "features": [
+    "8 inch",
+    "Stainless blades",
+    "Comfort handle",
+    "All-purpose"
+  ],
+  "bullets": [
+    "All-purpose 8-inch scissors with stainless-steel blades",
+    "Soft-grip handles reduce hand fatigue",
+    "Precision-ground edge cuts paper, card and fabric",
+    "Balanced design for clean, controlled cuts"
+  ],
+  "description": "All-purpose 8-inch scissors with stainless-steel blades. Soft-grip handles reduce hand fatigue Precision-ground edge cuts paper, card and fabric Balanced design for clean, controlled cuts.",
+  "dimensions": {
+    "length": "8.5 in",
+    "width": "3.5 in",
+    "height": "0.5 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "scissors",
+    "color": "Black",
+    "item_number": "1000010",
+    "model_number": "NW-SCISSORS_8IN",
+    "asin": "B0DEMO0010",
+    "upc": "800000000010",
+    "price": 5.99,
+    "dimensions": {
+      "length": "8.5 in",
+      "width": "3.5 in",
+      "height": "0.5 in"
+    },
+    "features": [
+      "8 inch",
+      "Stainless blades",
+      "Comfort handle",
+      "All-purpose"
+    ],
+    "bullets": [
+      "All-purpose 8-inch scissors with stainless-steel blades",
+      "Soft-grip handles reduce hand fatigue",
+      "Precision-ground edge cuts paper, card and fabric",
+      "Balanced design for clean, controlled cuts"
+    ],
+    "description": "All-purpose 8-inch scissors with stainless-steel blades. Soft-grip handles reduce hand fatigue Precision-ground edge cuts paper, card and fabric Balanced design for clean, controlled cuts.",
+    "live_bullets": [
+      "All-purpose 8-inch scissors with stainless-steel blades",
+      "Soft-grip handles reduce hand fatigue",
+      "Precision-ground edge cuts paper, card and fabric",
+      "Balanced design for clean, controlled cuts"
+    ],
+    "live_item_highlights": "8 inch; Stainless blades; Comfort handle; All-purpose"
+  }
+}

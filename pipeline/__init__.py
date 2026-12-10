@@ -1,0 +1,1 @@
+"""Northwind content pipeline package."""

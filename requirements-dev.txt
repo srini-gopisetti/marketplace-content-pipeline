@@ -1,0 +1,5 @@
+# Dev/CI tools only -- not needed to run the app. Install with:
+#   pip install -r requirements-dev.txt
+# The gate is: make check  (ruff + pytest, see Makefile and pyproject.toml).
+ruff==0.17.6
+pytest==8.4.2

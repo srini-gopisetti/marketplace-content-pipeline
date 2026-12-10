@@ -1,0 +1,47 @@
+# One command runs the whole demo: `docker compose up`.
+# A Postgres service holds the review datastore (per-user decisions +
+# append-only audit); the app runs in DEMO_MODE, so every warehouse query
+# is served from local fixtures and no VPN or credentials are needed.
+#
+# Optional live keys (Keepa competitor data, OpenAI images, Anthropic copy)
+# are passed through from your shell / a local .env if present; without
+# them the app still runs and those features show demo fixtures or ask for
+# a key only when used.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: pipeline
+      POSTGRES_PASSWORD: pipeline
+      POSTGRES_DB: pipeline
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pipeline -d pipeline"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DEMO_MODE: "true"
+      USE_DATASTORE: "true"
+      DATABASE_URL: "postgresql+psycopg://pipeline:pipeline@db:5432/pipeline"
+      PRODUCT_API_BACKEND: "mock"
+      IMAGE_GEN_BACKEND: "${IMAGE_GEN_BACKEND:-openai}"
+      OPENAI_API_KEY: "${OPENAI_API_KEY:-}"
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY:-}"
+      KEEPA_API_KEY: "${KEEPA_API_KEY:-}"
+      REVIEW_USER: "demo@northwind.example"
+    ports:
+      # Host 8502 -> container 8501, so this demo doesn't collide with
+      # anything already on 8501. Override with DEMO_PORT if you like.
+      - "${DEMO_PORT:-8502}:8501"
+    entrypoint: ["/app/docker-entrypoint.sh"]
+
+volumes:
+  dbdata:

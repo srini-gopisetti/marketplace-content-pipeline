@@ -1,0 +1,66 @@
+{
+  "sku": "nw_notebook_3pk",
+  "title": "Northwind Spiral Notebook, College Ruled, 3 Pack",
+  "hero_path": "product_data/nw_notebook_3pk_hero.png",
+  "photo": "product_data/nw_notebook_3pk_hero.png",
+  "brand": "Northwind",
+  "category": "notebook",
+  "color": "Assorted",
+  "price": 10.49,
+  "model_number": "NW-NOTEBOOK_3PK",
+  "item_number": "1000006",
+  "asin": "B0DEMO0006",
+  "features": [
+    "3 notebooks",
+    "College ruled",
+    "70 sheets each",
+    "Perforated"
+  ],
+  "bullets": [
+    "Three college-ruled spiral notebooks, 70 sheets each",
+    "Perforated pages tear out cleanly",
+    "Durable covers in assorted colors",
+    "Spiral binding lays flat for easy writing"
+  ],
+  "description": "Three college-ruled spiral notebooks, 70 sheets each. Perforated pages tear out cleanly Durable covers in assorted colors Spiral binding lays flat for easy writing.",
+  "dimensions": {
+    "length": "10.5 in",
+    "width": "8.0 in",
+    "height": "1.2 in"
+  },
+  "details": {
+    "brand": "Northwind",
+    "category": "notebook",
+    "color": "Assorted",
+    "item_number": "1000006",
+    "model_number": "NW-NOTEBOOK_3PK",
+    "asin": "B0DEMO0006",
+    "upc": "800000000006",
+    "price": 10.49,
+    "dimensions": {
+      "length": "10.5 in",
+      "width": "8.0 in",
+      "height": "1.2 in"
+    },
+    "features": [
+      "3 notebooks",
+      "College ruled",
+      "70 sheets each",
+      "Perforated"
+    ],
+    "bullets": [
+      "Three college-ruled spiral notebooks, 70 sheets each",
+      "Perforated pages tear out cleanly",
+      "Durable covers in assorted colors",
+      "Spiral binding lays flat for easy writing"
+    ],
+    "description": "Three college-ruled spiral notebooks, 70 sheets each. Perforated pages tear out cleanly Durable covers in assorted colors Spiral binding lays flat for easy writing.",
+    "live_bullets": [
+      "Three college-ruled spiral notebooks, 70 sheets each",
+      "Perforated pages tear out cleanly",
+      "Durable covers in assorted colors",
+      "Spiral binding lays flat for easy writing"
+    ],
+    "live_item_highlights": "3 notebooks; College ruled; 70 sheets each; Perforated"
+  }
+}
