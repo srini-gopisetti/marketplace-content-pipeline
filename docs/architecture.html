@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architecture — Marketplace Content Pipeline</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; background: #ffffff; color: #1f2328;
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 24px 56px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: #57606a; margin: 0 0 28px; }
+  h2 { font-size: 16px; margin: 36px 0 12px; color: #1f2328; }
+  .mermaid { background: #fff; text-align: center; }
+  .foot { color: #8b949e; font-size: 12px; margin-top: 40px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Marketplace Content Pipeline — Architecture</h1>
+    <p class="sub">Synthetic demo (Northwind Office), modeled on a real production system.
+      Every data source sits behind a provider chosen by an environment variable.</p>
+
+    <h2>Component &amp; seam view</h2>
+    <pre class="mermaid">
+flowchart TB
+    subgraph APP[&quot;Streamlit app (app.py)&quot;]
+        direction LR
+        F1[&quot;Listing copy&quot;]
+        F2[&quot;Listing images&quot;]
+        F3[&quot;Price benchmark&quot;]
+        F4[&quot;Listing alerts&quot;]
+        F5[&quot;Review + audit&quot;]
+    end
+
+    subgraph SEAM[&quot;Swappable providers — chosen by env var&quot;]
+        direction LR
+        P[&quot;product_api&lt;br/&gt;PRODUCT_API_BACKEND&quot;]
+        I[&quot;image backend&lt;br/&gt;IMAGE_GEN_BACKEND&quot;]
+        W[&quot;sqp_snowflake.connect()&lt;br/&gt;single warehouse seam&quot;]
+    end
+
+    subgraph DEMO[&quot;DEMO_MODE — offline fixtures&quot;]
+        direction LR
+        DP[&quot;mock product&lt;br/&gt;product_data/*.json&quot;]
+        DI[&quot;mock images&quot;]
+        DW[&quot;warehouse_demo&lt;br/&gt;fixtures + snapshots&quot;]
+    end
+
+    subgraph LIVE[&quot;Production integrations — the real system&quot;]
+        direction LR
+        ME[(Merceo&lt;br/&gt;PIM / catalog)]
+        KE[(Keepa&lt;br/&gt;competitor prices)]
+        SS[(SmartScout&lt;br/&gt;ASINs + search terms)]
+        SF[(Snowflake&lt;br/&gt;SP-API + cost)]
+        OA[(OpenAI&lt;br/&gt;image gen)]
+        AN[(Anthropic Claude&lt;br/&gt;copy + vision)]
+    end
+
+    subgraph DS[&quot;Review datastore — USE_DATASTORE&quot;]
+        direction LR
+        PG[(&quot;Postgres&lt;br/&gt;per-user decisions&lt;br/&gt;+ append-only audit&quot;)]
+        JS[&quot;JSON files&lt;br/&gt;laptop / offline&quot;]
+    end
+
+    APP --&gt; SEAM
+    APP --&gt; DS
+
+    P --&gt;|mock| DP
+    I --&gt;|mock| DI
+    W --&gt;|DEMO_MODE| DW
+    P --&gt;|live| ME
+    I --&gt;|openai| OA
+    W --&gt;|live| SF
+
+    F1 -.-&gt;|generate + score| AN
+    F1 -.-&gt;|product facts| ME
+    F1 -.-&gt;|competitor copy| KE
+    F1 -.-&gt;|keywords| SS
+    F2 -.-&gt;|vision validation| AN
+    F3 -.-&gt;|competitor prices| KE
+    F3 -.-&gt;|matches| SS
+    F3 -.-&gt;|cost to serve| SF
+    F4 -.-&gt;|status + fails| SF
+
+    DS --&gt;|flag on| PG
+    DS --&gt;|flag off| JS
+    </pre>
+
+    <h2>Review decision &amp; append-only audit</h2>
+    <pre class="mermaid">
+sequenceDiagram
+    actor R as Reviewer (SSO)
+    participant UI as Streamlit
+    participant RV as review / datastore
+    participant PG as Postgres
+    R-&gt;&gt;UI: Approve / reject an item
+    UI-&gt;&gt;RV: set_feedback(status, actor = SSO user)
+    RV-&gt;&gt;PG: upsert current state
+    RV-&gt;&gt;PG: append decision (who, what, when)
+    Note over PG: append-only audit trail
+    PG--&gt;&gt;UI: current status + full history
+    </pre>
+
+    <p class="foot">Open in any web browser. Source of truth: the diagrams in README.md.</p>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>
+  <script>
+    mermaid.initialize({ startOnLoad: true, theme: "default", securityLevel: "loose",
+      flowchart: { useMaxWidth: true, htmlLabels: true } });
+  </script>
+</body>
+</html>
